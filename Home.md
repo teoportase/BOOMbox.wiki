@@ -1,6 +1,8 @@
 ---
 ### Welcome to BOOMbox!
 
+*Note: This project was imported from Gitlab, but the wiki did not transfer completely unfortunately. Wiki information and image transfer in process.*
+
 ![boombox-page2](uploads/d59279c90e4a6af4c440648b7c633627/boombox-page2.png)
 
 
